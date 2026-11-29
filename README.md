@@ -1,6 +1,6 @@
 # Adaptive-RAG: reproduction, audit and a correctness-based router
 
-B.Tech project, IIT Jodhpur (DS3 Group 9)
+B.Tech project, IIT Jodhpur 
 **Team:** Nitish Gupta (B23CS1046), Devansh Saini (B23CS1013)
 **Supervisor:** Prof. Divya Saxena
 
