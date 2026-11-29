@@ -1,0 +1,11 @@
+{
+    "A (zero) acc": -1,
+    "B (single) acc": -1,
+    "C (multi) acc": -1,
+    "A (zero) pred num": 228,
+    "B (single) pred num": 1518,
+    "C (multi) pred num": 1254,
+    "A (zero) gold num": 0,
+    "B (single) gold num": 0,
+    "C (multi) gold num": 0
+}

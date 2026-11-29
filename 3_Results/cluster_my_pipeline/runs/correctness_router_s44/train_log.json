@@ -1,0 +1,58 @@
+{
+  "args": {
+    "model": "roberta-base",
+    "train_file": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/valdata/correct_devA.json",
+    "val_file": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/valdata/correct_devB.json",
+    "test_file": "/scratch/data/divyasaxena_rs/DS3_Group9/Adaptive-RAG/classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/predict.json",
+    "out": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/runs/correctness_router_s44",
+    "epochs": 8,
+    "lr": 2e-05,
+    "bs": 32,
+    "max_len": 64,
+    "seed": 44
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "train_bce": 0.6282309617685236,
+      "devB_bce": 0.593270479964228
+    },
+    {
+      "epoch": 2,
+      "train_bce": 0.5859376580818839,
+      "devB_bce": 0.5698156606488164
+    },
+    {
+      "epoch": 3,
+      "train_bce": 0.5389995555514875,
+      "devB_bce": 0.5631220182944099
+    },
+    {
+      "epoch": 4,
+      "train_bce": 0.4869759510392728,
+      "devB_bce": 0.5647595682467027
+    },
+    {
+      "epoch": 5,
+      "train_bce": 0.4317244420880857,
+      "devB_bce": 0.5865666469374147
+    },
+    {
+      "epoch": 6,
+      "train_bce": 0.3854504512703937,
+      "devB_bce": 0.618691193595782
+    },
+    {
+      "epoch": 7,
+      "train_bce": 0.3463404609457306,
+      "devB_bce": 0.636891068713141
+    },
+    {
+      "epoch": 8,
+      "train_bce": 0.3272441275741743,
+      "devB_bce": 0.6434687502348813
+    }
+  ],
+  "best_devB_bce": 0.5631220182944099,
+  "train_seconds": 2550.9290964603424
+}

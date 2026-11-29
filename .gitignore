@@ -1,0 +1,27 @@
+# macOS / editors / Office lock files
+.DS_Store
+~$*
+# Python and Node build output
+__pycache__/
+*.pyc
+node_modules/
+# Pretrained tokenizer copies saved with each run (re-downloadable from Hugging Face; ~19 MB total)
+3_Results/cluster_my_pipeline/runs/*/tokenizer.json
+3_Results/cluster_my_pipeline/runs/*/spiece.model
+# Third-party paper: link instead of redistributing (https://arxiv.org/abs/2403.14403)
+5_Paper/*.pdf
+# Model weights never belong in git
+*.bin
+*.safetensors
+*.pt
+# Raw Slurm logs and duplicate snapshots of the code
+3_Results/job_logs/
+3_Results/cluster_my_pipeline/*.py
+3_Results/cluster_my_pipeline/jobs/
+3_Results/cluster_my_pipeline/RESULTS.md
+4_Code/my_pipeline/RESULTS.md
+# Hugging Face config/tokenizer files and prediction-step logs saved with each run
+3_Results/cluster_my_pipeline/runs/*/config.json
+3_Results/cluster_my_pipeline/runs/*/special_tokens_map.json
+3_Results/cluster_my_pipeline/runs/*/tokenizer_config.json
+3_Results/cluster_my_pipeline/runs/*/predict/logs.log

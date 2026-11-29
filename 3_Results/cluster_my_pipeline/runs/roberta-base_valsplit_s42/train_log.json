@@ -1,0 +1,70 @@
+{
+  "args": {
+    "model": "roberta-base",
+    "train_file": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/valdata/train_binary_plus_silver_devA.json",
+    "valid_file": "/scratch/data/divyasaxena_rs/DS3_Group9/Adaptive-RAG/classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xl/silver/valid.json",
+    "predict_file": "/scratch/data/divyasaxena_rs/DS3_Group9/Adaptive-RAG/classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/predict.json",
+    "out": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/runs/roberta-base_valsplit_s42",
+    "epochs": 10,
+    "lr": 2e-05,
+    "bs": 32,
+    "max_len": 64,
+    "class_weighted": false,
+    "seed": 42,
+    "extra_predict_file": "/scratch/data/divyasaxena_rs/DS3_Group9/my_pipeline/valdata/dev_predict.json",
+    "extra_out": "dev_probs.json"
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "loss": 0.8085786894748085,
+      "silver_valid_acc": 0.44
+    },
+    {
+      "epoch": 2,
+      "loss": 0.48115761154576353,
+      "silver_valid_acc": 0.43555555555555553
+    },
+    {
+      "epoch": 3,
+      "loss": 0.3899111693626956,
+      "silver_valid_acc": 0.5155555555555555
+    },
+    {
+      "epoch": 4,
+      "loss": 0.3034228044513025,
+      "silver_valid_acc": 0.5466666666666666
+    },
+    {
+      "epoch": 5,
+      "loss": 0.2463941341168002,
+      "silver_valid_acc": 0.502962962962963
+    },
+    {
+      "epoch": 6,
+      "loss": 0.19501331291700663,
+      "silver_valid_acc": 0.5362962962962963
+    },
+    {
+      "epoch": 7,
+      "loss": 0.1557789026220378,
+      "silver_valid_acc": 0.5355555555555556
+    },
+    {
+      "epoch": 8,
+      "loss": 0.11809222124713031,
+      "silver_valid_acc": 0.49925925925925924
+    },
+    {
+      "epoch": 9,
+      "loss": 0.09336871365575414,
+      "silver_valid_acc": 0.5148148148148148
+    },
+    {
+      "epoch": 10,
+      "loss": 0.07230025438689872,
+      "silver_valid_acc": 0.5281481481481481
+    }
+  ],
+  "train_seconds": 79.49720621109009
+}
